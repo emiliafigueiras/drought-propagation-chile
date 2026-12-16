@@ -28,7 +28,13 @@ Monthly drought indices and identified drought events for four catchments (Petor
 - Vegetation: MODIS MOD13Q1 v061 (Didan, 2021), https://doi.org/10.5067/MODIS/MOD13Q1.061
 
 ## Licence
-CC-BY 4.0
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The data in this repository are licensed under CC BY 4.0.
+You are free to share and adapt the data for any purpose, provided that
+appropriate credit is given by citing the associated article and dataset.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
 
 ## Contact
 Emilia Figueiras, Universidad de Buenos Aires (efigueiras@agro.uba.ar)
